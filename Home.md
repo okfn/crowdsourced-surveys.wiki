@@ -12,6 +12,7 @@ This wiki will attempt to document the entire process of setting up a crowdsourc
 * Heroku for deployment, with two deployment pipelines:
   * API pipeline, connected to our own GitHub fork of the Ushahidi API
   * Frontend pipeline, also connected to our frontend fork
+* Amazon S3 for storing media files (we also collect pictures of the crowdsourced items)
 * GitHub pages, for a [static wrapper embedding a form of our choice](https://github.com/okfn/crowdsourced-surveys/tree/gh-pages)
 
 
