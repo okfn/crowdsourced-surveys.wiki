@@ -19,7 +19,7 @@ This wiki will attempt to document the entire process of setting up a crowdsourc
 
 1. Create [a new Heroku pipeline](https://dashboard.heroku.com/pipelines/new) for the API, set a name for it and connect it to a GitHub repository containing the Ushahidi API source code.
 2. Create [a new Heroku pipeline](https://dashboard.heroku.com/pipelines/new) for the web client, set a name for it and connect it to a GitHub repository containing the Ushahidi client source code.
-3. Check the [heroku] section for instructions about setting up the environment there.
+3. Check the [[heroku|heroku]] wiki page for instructions about setting up the environment there.
 4. Access the MySQL database of your API using the tool of your choice, and read from the table `oauth_clients` the client secret corresponding to the `ushahidiui` client. Take a note of that.
 5. Clone the [API wrapper repository](https://github.com/okfn/crowdsourced-surveys). Create a `.env` file based on the [example provided](https://github.com/okfn/crowdsourced-surveys/blob/master/.env.example). Fill in your user credentials and the secret obtained in the previous step. Then follow the rest of the instructions in the [repository README file](https://github.com/okfn/crowdsourced-surveys/blob/master/README.md).
 6. Test if everything went ok by using the `test` command like this:
